@@ -292,7 +292,7 @@ const Header: React.FC<PropsType> = (props) => {
           transition={{duration: 0.4}}>
           <button onClick={closeSearchPage} className="search-page-back-btn"><Arrow /></button>
           <span className="search-input-box">
-            <button className="search-btn"><Search /></button>
+            <button className="search-btn" onMouseDown={() => searchTheProduct("onClick")}><Search /></button>
             <input 
               className="search-input-feild"
               type="text" 
@@ -355,7 +355,7 @@ const Header: React.FC<PropsType> = (props) => {
                 )
               })}
               { searchInput !== "" &&
-                <button className="mobile-search-page-btn" onClick={() => searchTheProduct("onClick")}>Search all "{searchInput}"</button>
+                <button className="mobile-search-page-btn" onMouseDown={() => searchTheProduct("onClick")}>Search all "{searchInput}"</button>
               }
             </ul>
             }
